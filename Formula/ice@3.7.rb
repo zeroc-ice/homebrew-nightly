@@ -2,13 +2,13 @@ class IceAT37 < Formula
     desc "Comprehensive RPC framework"
     homepage "https://zeroc.com"
 
-    version "3.7.12-nightly.20261209.1"
-    url "https://github.com/zeroc-ice/ice/archive/5088c7e9e13d7a1219d97476a6dd712a75b36ac8.tar.gz"
-    sha256 "2c2010e4d3c22f37b124c5c500310e049276579ee514879ea1dffab275f5f327"
+    version "3.7.12-nightly.20261211.1"
+    url "https://github.com/zeroc-ice/ice/archive/1ed0f7364d5d27578333d3d141e839a0ec8e0b33.tar.gz"
+    sha256 "b0ff20329b045591ee857afee85f42e0f7e8c38d51ad0f636e050e530e20939a"
 
   bottle do
     root_url "https://download.zeroc.com/ice/nightly/3.7"
-    sha256 cellar: :any, arm64_tahoe: "3b2eda71456944507da13f461b8ce2832b20ad63f4aad3d2d5f0d1d32ec4cd22"
+    sha256 cellar: :any, arm64_tahoe: "e7c6b76b650fb363369cee2ba7400185642075ec7a7d86ba9ca5cdd3c0af79a3"
   end
 
     depends_on "lmdb"
