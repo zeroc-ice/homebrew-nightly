@@ -1,8 +1,8 @@
 cask "icegridgui@3.9" do
-  version "3.9.0-nightly.20261229.1"
-  sha256 "aab8be883cfdf8dd279e7644c749ad66244bc3e3a6b7f74120e0346708e3480c"
+  version "3.9.0-nightly.20261230.1"
+  sha256 "d12479d2b338164723be82ab270aa481a0fa3b15ec3064236266c3043f71d0bb"
 
-  url "https://download.zeroc.com/ice/nightly/3.9/IceGridGUI-3.9.0-nightly.20261229.1.dmg"
+  url "https://download.zeroc.com/ice/nightly/3.9/IceGridGUI-3.9.0-nightly.20261230.1.dmg"
   name "IceGrid GUI"
   desc "Graphical administration tool for IceGrid"
   homepage "https://zeroc.com"
